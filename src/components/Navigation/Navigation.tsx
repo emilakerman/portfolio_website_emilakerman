@@ -13,9 +13,9 @@ const Nav = styled.nav`
   right: 0;
   z-index: 100;
   padding: ${theme.spacing.md} ${theme.spacing.lg};
-  background: rgba(10, 10, 15, 0.7);
+  background: rgba(${theme.colors.bgRgb}, 0.7);
   backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(99, 102, 241, 0.1);
+  border-bottom: 1px solid rgba(${theme.colors.accentRgb}, 0.1);
 `;
 
 const NavInner = styled.div`
@@ -91,7 +91,7 @@ const MobileMenu = styled(motion.div)`
   top: 60px;
   left: 0;
   right: 0;
-  background: rgba(10, 10, 15, 0.95);
+  background: rgba(${theme.colors.bgRgb}, 0.95);
   backdrop-filter: blur(20px);
   padding: ${theme.spacing.xl};
   display: flex;
@@ -110,7 +110,6 @@ const MobileNavLink = styled.a<{ $active: boolean }>`
 const navItems = [
   { id: 'projects', label: 'Projects' },
   { id: 'skills', label: 'Skills' },
-  { id: 'claude-code', label: 'Claude Code' },
   { id: 'contact', label: 'Contact' },
 ];
 

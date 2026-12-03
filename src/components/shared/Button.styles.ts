@@ -9,7 +9,7 @@ export const PrimaryButton = styled.a`
   gap: ${theme.spacing.sm};
   padding: ${theme.spacing.md} ${theme.spacing.xl};
   background: ${theme.colors.accent};
-  color: white;
+  color: ${theme.colors.onAccent};
   font-size: ${theme.fontSize.body};
   font-weight: 600;
   border-radius: ${theme.radius.full};
@@ -20,7 +20,7 @@ export const PrimaryButton = styled.a`
   &:hover {
     background: ${theme.colors.accentLight};
     transform: translateY(-2px);
-    box-shadow: 0 8px 30px rgba(99, 102, 241, 0.4);
+    box-shadow: 0 8px 30px rgba(${theme.colors.accentRgb}, 0.4);
   }
 `;
 

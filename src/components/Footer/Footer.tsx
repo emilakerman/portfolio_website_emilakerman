@@ -2,6 +2,7 @@
 
 import styled from 'styled-components';
 import { theme } from '@/lib/theme';
+import LookToggle from './LookToggle';
 
 const FooterWrapper = styled.footer`
   padding: ${theme.spacing['2xl']} ${theme.spacing.lg};
@@ -48,6 +49,7 @@ export default function Footer() {
     <FooterWrapper>
       <FooterInner>
         <Copyright>&copy; {new Date().getFullYear()} Emil Akerman</Copyright>
+        <LookToggle />
         <FooterLinks>
           <FooterLink href="https://github.com/emilakerman" target="_blank" rel="noopener noreferrer">
             GitHub

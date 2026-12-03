@@ -6,6 +6,41 @@
   padding: 0;
 }
 
+/* The colours of each look; the values mirror `palette` in src/lib/theme.ts. */
+:root {
+  --color-bg: #0a0a0f;
+  --color-bg-light: #12121a;
+  --color-bg-card: #16161f;
+  --color-text: #e4e4e7;
+  --color-text-muted: #a1a1aa;
+  --color-text-dim: #71717a;
+  --color-accent: #6366f1;
+  --color-accent-light: #818cf8;
+  --color-on-accent: #ffffff;
+  --color-border: #27272a;
+  --color-border-light: #3f3f46;
+  --accent-rgb: 99, 102, 241;
+  --accent-light-rgb: 129, 140, 248;
+  --bg-rgb: 10, 10, 15;
+}
+
+html[data-look='dystopia'] {
+  --color-bg: #090706;
+  --color-bg-light: #130f0c;
+  --color-bg-card: #17120e;
+  --color-text: #f0e6d8;
+  --color-text-muted: #b5a593;
+  --color-text-dim: #7f7163;
+  --color-accent: #ff9a2e;
+  --color-accent-light: #ffb65c;
+  --color-on-accent: #0b0705;
+  --color-border: #2e231b;
+  --color-border-light: #4a3829;
+  --accent-rgb: 255, 154, 46;
+  --accent-light-rgb: 255, 182, 92;
+  --bg-rgb: 9, 7, 6;
+}
+
 html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
@@ -13,8 +48,8 @@ html {
 }
 
 body {
-  background: #0a0a0f;
-  color: #e4e4e7;
+  background: var(--color-bg);
+  color: var(--color-text);
   overflow-x: hidden;
 }
 

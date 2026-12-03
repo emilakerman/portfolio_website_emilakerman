@@ -36,7 +36,7 @@ const ContactLink = styled.a`
     border-color: ${theme.colors.accent};
     color: ${theme.colors.accentLight};
     transform: translateY(-2px);
-    box-shadow: 0 8px 30px rgba(99, 102, 241, 0.15);
+    box-shadow: 0 8px 30px rgba(${theme.colors.accentRgb}, 0.15);
   }
 `;
 

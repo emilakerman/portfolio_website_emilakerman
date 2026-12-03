@@ -3,11 +3,12 @@
 import styled from 'styled-components';
 import { theme } from '@/lib/theme';
 import PhoneMockup from '@/components/PhoneMockup/PhoneMockup';
-import type { Project } from '@/data/projects';
+import type { MobileProject } from '@/data/projects';
 
 const Card = styled.div`
   display: flex;
   flex-direction: column;
+  height: 100%;
   align-items: center;
   gap: ${theme.spacing.lg};
   padding: ${theme.spacing.xl};
@@ -43,8 +44,18 @@ const PlatformBadge = styled.span<{ $color: string }>`
   letter-spacing: 1px;
 `;
 
+const RolePill = styled.span`
+  font-size: ${theme.fontSize.xs};
+  font-weight: 600;
+  color: ${theme.colors.text};
+  padding: ${theme.spacing.xs} ${theme.spacing.md};
+  border-radius: ${theme.radius.full};
+  border: 1px solid ${theme.colors.borderLight};
+  background: ${theme.colors.bg};
+`;
+
 interface ProjectCardProps {
-  project: Project;
+  project: MobileProject;
   index: number;
 }
 
@@ -54,12 +65,13 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       <PhoneMockup
         platform={project.platform}
         accentColor={project.accentColor}
-        appId={project.id}
+        name={project.name}
         index={index}
         screenshotUrl={project.screenshotUrl}
       />
       <PlatformBadge $color={project.accentColor}>{project.framework}</PlatformBadge>
       <AppName>{project.name}</AppName>
+      {project.role && <RolePill>{project.role}</RolePill>}
       <AppDescription>{project.description}</AppDescription>
     </Card>
   );

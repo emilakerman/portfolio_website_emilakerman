@@ -25,7 +25,7 @@ const Chip = styled.div`
   &:hover {
     border-color: ${theme.colors.accent};
     color: ${theme.colors.accentLight};
-    box-shadow: 0 0 20px rgba(99, 102, 241, 0.15);
+    box-shadow: 0 0 20px rgba(${theme.colors.accentRgb}, 0.15);
   }
 `;
 

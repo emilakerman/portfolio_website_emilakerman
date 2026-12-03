@@ -9,8 +9,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Emil Akerman - Mobile App Developer',
-  description: 'Portfolio of Emil Akerman, a mobile app developer specializing in React Native, Flutter, and cross-platform development.',
+  title: 'Emil Akerman - Full-Stack & Mobile Developer',
+  description: 'Portfolio of Emil Akerman, a full-stack and mobile developer building web apps with Next.js and NestJS and cross-platform mobile apps with React Native and Flutter.',
 };
 
 export default function RootLayout({
@@ -19,7 +19,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    // The home page's look script adds attributes to <html> before hydration.
+    <html lang="en" suppressHydrationWarning>
       <body className={inter.variable} style={{ fontFamily: 'var(--font-inter)' }}>
         <StyledComponentsRegistry>{children}</StyledComponentsRegistry>
       </body>

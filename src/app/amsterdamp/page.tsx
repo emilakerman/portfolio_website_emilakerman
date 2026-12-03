@@ -3,7 +3,8 @@
 import { useState, useEffect, useCallback } from "react";
 import styled, { keyframes } from "styled-components";
 import { motion } from "framer-motion";
-import { theme } from "@/lib/theme";
+// This page keeps the original colours whatever look the home page shows.
+import { staticTheme as theme } from "@/lib/theme";
 
 type City = "hamburg" | "berlin";
 
